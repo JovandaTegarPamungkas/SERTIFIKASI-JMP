@@ -12,7 +12,6 @@ class KelolaKuePage extends StatefulWidget {
 }
 
 class _KelolaKuePageState extends State<KelolaKuePage> {
-  // ... (kode _refreshKueList, _goToAddPage, _deleteKue tetap sama) ...
   final dbHelper = DatabaseHelper();
   List<Kue> _kueList = [];
   bool _isLoading = true;
@@ -134,4 +133,5 @@ class _KelolaKuePageState extends State<KelolaKuePage> {
       ),
     );
   }
+
 }
